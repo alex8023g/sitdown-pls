@@ -1,0 +1,63 @@
+@font-face {
+  font-family: 'TT Firs Neue Regular';
+  src: url('../fonts/TTFirsNeue-Regular.woff') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Firs Neue Medium';
+  src: url('../fonts/TTFirsNeue-Medium.woff') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'TT Firs Neue Bold';
+  src: url('../fonts/TTFirsNeue-Bold.woff') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto Regular';
+  src: url('../fonts/Roboto-Regular.woff') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Roboto Bold';
+  src: url('../fonts/Roboto-Bold.woff') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 36px;
+  max-width: 1352px;
+  outline: 1px solid coral;
+
+}
+
+@media (max-width: 1024px) {
+  .container {
+    padding: 0 36px;
+    outline: 1px solid blue;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 72px;
+    outline: 1px solid blue;
+  }
+}
+
+@media (max-width: 575px) {
+  .container {
+    padding: 0 12px;
+    outline: 1px solid blue;
+  }
+}

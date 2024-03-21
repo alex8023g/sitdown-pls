@@ -1,0 +1,148 @@
+.header {
+
+  &__phone-extra-menu-row {
+    background-color: #F6F6F6;
+  }
+
+  &__phone-extra-menu-box {
+    display: flex;
+    margin: 0 auto;
+    padding: 0 36px;
+    max-width: 1352px;
+    outline: 1px solid coral;
+  }
+
+  &__phone-box {
+    display: flex;
+    margin-right: auto;
+    align-items:center;
+    min-width: 250px;
+  }
+
+  &__phone-number {
+    color: #FF862F;
+
+  }
+
+  &__extra-menu-list {
+    display: flex;
+    padding: 18px 0;
+  }
+
+  &__extra-menu-item:not(:last-child) {
+    margin-right: 64px;
+  }
+
+  &__logo-main-menu-box {
+    display: flex;
+    justify-content: space-between;
+  }
+  &__logo {
+    margin-right: auto;
+  }
+  &__main-menu-list {
+    display: flex;
+    justify-content: space-between;
+    padding: 36px 0 33px 30px;
+    width: 952px;
+    outline: 1px solid blue;
+  }
+  &__main-menu-item {
+
+  }
+  &__search-box {
+    position: relative;
+  }
+  &__search-form {
+    margin-right: 130px;
+    padding: 20px 70px 20px 32px;
+    max-width: 1061px;
+    border-radius: 10px;
+    background-color: #F6F6F6;
+  }
+  &__search-text-input {
+    width: 100%;
+  }
+  &__user-cart-box {
+    position: absolute;
+    right: 36px;
+    bottom: 15px;
+  }
+  &__user-img {
+    margin-right: 32px;
+    width: 26px;
+    height: 28px;
+  }
+  &__cart-img {
+    width: 41px;
+    height: 28px;
+  }
+
+}
+
+@media(max-width: 1024px ){
+  .header {
+    &__phone-extra-menu-row {
+      background-color: white;
+    }
+    &__phone-extra-menu-box {
+      display: block;
+      padding: 0;
+    }
+    &__phone-box {
+      padding: 0 36px;
+    }
+    &__phone-number {
+      padding: 22px 0;
+    }
+    &__extra-menu-list {
+      padding: 18px 36px;
+      background-color: #F6F6F6;
+    }
+
+    &__user-cart-box {
+      right: 36px;
+      bottom: 160px;
+    }
+  }
+}
+
+@media(max-width: 900px) {
+  .header {
+    &__extra-menu-item:not(:last-child) {
+      margin-right: 35px;
+    }
+    &__logo-main-menu-box {
+      display: block;
+    }
+    &__logo {
+      padding-top: 33px;
+    }
+    &__main-menu-list {
+      padding-left: 0;
+      width: auto;
+    }
+  }
+}
+
+@media(max-width: 768px) {
+  .header {
+    &__phone-box {
+      padding: 0 72px;
+    }
+    &__extra-menu-list {
+      justify-content: space-between;
+      padding: 18px 72px;
+    }
+    &__extra-menu-item:not(:last-child) {
+      margin-right: 0;
+    }
+    &__search-form {
+      margin-right: 0;
+    }
+    &__user-cart-box {
+      right: 72px;
+      // bottom: 160px;
+    }
+  }
+}

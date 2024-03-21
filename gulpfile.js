@@ -26,6 +26,8 @@ console.log('process.env.NODE_ENV', process.env.NODE_ENV);
 const isDev = process.env.NODE_ENV === 'development';
 const isProd = process.env.NODE_ENV === 'production';
 
+console.log({ isDev, isProd });
+
 const clean = () => {
   return del(['dist/*']);
 };
