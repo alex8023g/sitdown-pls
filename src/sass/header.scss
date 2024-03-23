@@ -21,12 +21,26 @@
 
   &__phone-number {
     color: #FF862F;
+    color: var(--secondary, #FF862F);
+    font-family: "Open Sans Reg";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%;
+    /* 14px */
 
   }
 
   &__extra-menu-list {
     display: flex;
-    padding: 16px 0 15px 0;
+    padding: 17px 0 18px 0;
+    color: var(--grey, #999);
+    font-family: "Open Sans Reg";
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%;
+    /* 14px */
   }
 
   &__extra-menu-item:not(:last-child) {
@@ -43,8 +57,14 @@
   &__main-menu-list {
     display: flex;
     justify-content: space-between;
-    padding: 36px 0 33px 30px;
+    padding: 36px 2px 33px 0;
     width: 952px;
+    color: var(--black, #333);
+    font-family: "Open Sans Reg";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
     outline: 1px solid blue;
   }
   &__main-menu-item {
@@ -82,6 +102,8 @@
     height: 28px;
   }
   &__search-btn {
+    width: 33px;
+    height: 33px;
   }
   &__search-icon {
     fill: #999999

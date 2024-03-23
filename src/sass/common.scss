@@ -1,34 +1,22 @@
 @font-face {
-  font-family: 'TT Firs Neue Regular';
-  src: url('../fonts/TTFirsNeue-Regular.woff') format('truetype');
+  font-family: 'Open Sans Bold';
+  // src: url('../fonts/OpenSans-Regular.ttf') format('truetype');
+  src: url('../fonts/OpenSans-Bold.woff') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'TT Firs Neue Medium';
-  src: url('../fonts/TTFirsNeue-Medium.woff') format('truetype');
+  font-family: 'Open Sans SemiBold';
+  // src: url('../fonts/OpenSans-Regular.ttf') format('truetype');
+  src: url('../fonts/OpenSans-SemiBold.woff') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
 
 @font-face {
-  font-family: 'TT Firs Neue Bold';
-  src: url('../fonts/TTFirsNeue-Bold.woff') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Roboto Regular';
-  src: url('../fonts/Roboto-Regular.woff') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-}
-
-@font-face {
-  font-family: 'Roboto Bold';
-  src: url('../fonts/Roboto-Bold.woff') format('truetype');
+  font-family: 'Open Sans Reg';
+  src: url('../fonts/OpenSans-Regular.woff') format('woff');
   font-weight: normal;
   font-style: normal;
 }
