@@ -184,48 +184,63 @@
 
 @media(max-width: 900px) {
   .header {
+    &__phone-box {
+      padding: 0 72px;
+    }
     &__extra-menu-list {
       gap: 0;
       justify-content: space-between;
+      padding: 18px 72px;
     }
     &__logo-main-menu-box {
       display: block;
+      // padding: 0 68px;
     }
     &__logo {
       padding-top: 33px;
     }
     &__main-menu-list {
-      // padding-left: 0;
+      padding: 33px 0px;
       max-width: none;
       width: auto;
+      font-size: 14px;
     }
+    &__search-form {
+      margin-right: 0;
+    }
+
+    &__user-cart-box {
+      right: 72px;
+      bottom: 145px;
+    }
+
   }
 }
 
 @media(max-width: 768px) {
   .header {
-    &__phone-box {
-      padding: 0 72px;
-    }
-    &__extra-menu-list {
-      justify-content: space-between;
-      padding: 18px 72px;
-    }
+    // &__phone-box {
+    //   padding: 0 72px;
+    // }
+    // &__extra-menu-list {
+    //   justify-content: space-between;
+    //   padding: 18px 72px;
+    // }
 
-    &__main-menu-list {
-      padding: 33px 0px ;
-      font-size: 14px;
-    }
+    // &__main-menu-list {
+    //   padding: 33px 0px ;
+    //   font-size: 14px;
+    // }
 
-    &__extra-menu-item:not(:last-child) {
-      margin-right: 0;
-    }
-    &__search-form {
-      margin-right: 0;
-    }
-    &__user-cart-box {
-      right: 72px;
-      bottom: 145px;
-    }
+    // &__extra-menu-item:not(:last-child) {
+    //   margin-right: 0;
+    // }
+    // &__search-form {
+    //   margin-right: 0;
+    // }
+    // &__user-cart-box {
+    //   right: 72px;
+    //   bottom: 145px;
+    // }
   }
 }
