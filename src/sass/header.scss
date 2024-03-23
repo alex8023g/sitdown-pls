@@ -8,15 +8,16 @@
     display: flex;
     margin: 0 auto;
     padding: 0 36px;
+    justify-content: space-between;
     max-width: 1352px;
     outline: 1px solid coral;
   }
 
   &__phone-box {
     display: flex;
-    margin-right: auto;
+    // margin-right: auto;
     align-items:center;
-    min-width: 250px;
+    // min-width: 250px;
   }
 
   &__phone-number {
@@ -33,6 +34,7 @@
 
   &__extra-menu-list {
     display: flex;
+    gap: 64px;
     padding: 17px 0 18px 0;
     color: var(--grey, #999);
     font-family: "Open Sans Reg";
@@ -43,9 +45,9 @@
     /* 14px */
   }
 
-  &__extra-menu-item:not(:last-child) {
-    margin-right: 64px;
-  }
+  // &__extra-menu-item:not(:last-child) {
+  //   margin-right: 64px;
+  // }
 
   &__logo-main-menu-box {
     display: flex;
@@ -53,6 +55,7 @@
   }
   &__logo {
     margin-right: auto;
+    padding-right: 20px;
   }
   &__main-menu-list {
     display: flex;
@@ -83,10 +86,22 @@
   }
   &__search-icon {
     margin-right: 7px;
+    fill: red;
   }
   &__search-text-input {
     width: 100%;
   }
+
+  &__search-text-input::placeholder {
+    color: var(--grey, #999);
+    font-family: "Open Sans Reg";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+    /* 19.2px */
+  }
+
   &__user-cart-box {
     position: absolute;
     right: 36px;
@@ -136,10 +151,16 @@
       padding: 18px 36px;
       background-color: #F6F6F6;
     }
-
+    &__main-menu-list {
+      padding-top: 35px;
+      max-width: 700px;
+    }
+    &__search-form {
+      max-width: 733px;
+    }
     &__user-cart-box {
       right: 36px;
-      bottom: 160px;
+      bottom: 162px;
     }
   }
 }
