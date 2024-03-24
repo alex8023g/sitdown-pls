@@ -1,5 +1,5 @@
 .header {
-
+  padding-bottom: 30px;
   &__phone-extra-menu-row {
     background-color: #F6F6F6;
   }
@@ -100,7 +100,7 @@
   }
   &__search-text-input {
     position: relative;
-    top: 4px;
+    top: 2px;
     width: 100%;
     color: var(--grey, #999);
     font-family: "Open Sans Reg";
@@ -152,6 +152,7 @@
 
 @media(max-width: 1024px ){
   .header {
+      padding-bottom: 33px;
     &__phone-extra-menu-row {
       background-color: white;
     }
