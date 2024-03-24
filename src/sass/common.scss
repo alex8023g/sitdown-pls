@@ -25,27 +25,27 @@
   margin: 0 auto;
   padding: 0 36px;
   max-width: 1352px;
-  outline: 1px solid coral;
+  // outline: 1px solid blue;
 
 }
 
 @media (max-width: 1024px) {
   .container {
     padding: 0 36px;
-    outline: 1px solid blue;
+    // outline: 1px solid blue;
   }
 }
 
 @media (max-width: 900px) {
   .container {
     padding: 0 68px;
-    outline: 1px solid blue;
+    // outline: 1px solid blue;
   }
 }
 
 @media (max-width: 700px) {
   .container {
     padding: 0 12px;
-    outline: 1px solid blue;
+    // outline: 1px solid blue;
   }
 }
