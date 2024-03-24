@@ -1,5 +1,5 @@
 .special-offers {
-  padding: 70px 0;
+  padding: 71px 0 69px 0;
   white-space: normal;
   &__title {
     margin-bottom: 26px;
@@ -39,7 +39,7 @@
   }
 
   &__item-title {
-    max-width: 230px;
+    max-width: 225px;
     color: var(--black, #333);
     // white-space: nowrap;
     font-family: "Open Sans Reg";
