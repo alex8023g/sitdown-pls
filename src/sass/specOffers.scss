@@ -105,6 +105,12 @@
     grid-area: 1 / 4 / 2 / 5;
   }
 
+    &__card-4,
+    &__card-5,
+    &__card-6 {
+      display: none;
+    }
+
   &__item-title {
     margin-bottom: auto;
     max-width: 225px;
@@ -197,6 +203,29 @@
 
     &__card-3 {
       display: none;
+    }
+  }
+}
+
+@media(max-width: 575px) {
+  .special-offers {
+    padding-top: 161px;
+    &__title {
+      font-size: 24px;
+    }
+    &__list {
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+    &__card {
+      padding-top: 29.5px;
+    }
+    &__card-3,
+    &__card-4,
+    &__card-5,
+    &__card-6 {
+      display: block;
     }
   }
 }
