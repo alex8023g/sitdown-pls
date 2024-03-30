@@ -39,12 +39,6 @@
 @media(max-width: 900px) {
   .hero {
     background-image: url('../img/hero-768.png');
-    &__title {
-      padding-left: 5px;
-    }
-    &__btn {
-      margin-left: 5px;
-    }
   }
 }
 
