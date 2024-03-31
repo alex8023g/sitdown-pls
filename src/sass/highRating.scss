@@ -139,6 +139,9 @@
       align-items: center;
     }
 
+    &__card-img {
+      max-height: 100%;
+    }
     &__bottom-box {
       padding: 0;
       align-items: stretch;
