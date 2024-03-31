@@ -28,3 +28,42 @@
     padding: 22px 35px;
   }
 }
+
+@media (max-width: 1024px) {
+  .banner {
+    background-image: url('../img/oxford-1024.png');
+  }
+}
+
+@media (max-width: 1024px) {
+  .banner {
+    &__container {
+      padding-left: 36px;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .banner {
+    padding-top: 32px;
+    padding-bottom: 0;
+    height: 210px;
+    background-image: url('../img/oxford-320.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    &__container {
+      padding-left: 12px;
+    }
+
+    &__title {
+      font-size: 24px;
+      letter-spacing: 0;
+    }
+
+    &__subtitle {
+      margin-bottom: 141px;
+      max-width: 200px;
+      font-size: 16px;
+    }
+  }
+}

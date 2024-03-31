@@ -83,3 +83,11 @@
     // outline: 1px solid blue;
   }
 }
+
+@media (max-width: 575px) {
+  .btn-contain {
+    margin-left: 0;
+    width: 100%;
+    font-size: 16px;
+  }
+}
