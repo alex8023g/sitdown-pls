@@ -21,6 +21,13 @@
   font-style: normal;
 }
 
+@font-face {
+  font-family: 'Playfair Display Bold';
+  src: url('../fonts/PlayfairDisplay-Bold.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+}
+
 .container {
   margin: 0 auto;
   padding: 0 36px;
@@ -40,6 +47,20 @@
   /* 16px */
   border-radius: 10px;
   border: 2px solid var(--primary, #a65cf0);
+}
+
+.btn-contain {
+  padding: 22px 52px;
+  border-radius: 10px;
+  color: var(--white, #fff);
+  text-align: center;
+  font-family: 'Open Sans SemiBold';
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 100%;
+  /* 16px */
+  background-color: var(--primary, #a65cf0);
 }
 
 @media (max-width: 1024px) {

@@ -1,0 +1,30 @@
+.banner {
+  padding: 153px 0 150px 0;
+  background-image: url('../img/oxford-1920.png');
+
+  &__title {
+    padding-left: 2px;
+    color: var(--gold, #d5b986);
+    font-family: 'Playfair Display Bold';
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 900;
+    line-height: 120%; /* 72px */
+    letter-spacing: 1px;
+  }
+
+  &__subtitle {
+    margin-bottom: 50px;
+    max-width: 500px;
+    color: var(--white, #fff);
+    font-family: 'Open Sans Reg';
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 120%;
+  }
+
+  &__btn-contain {
+    padding: 22px 35px;
+  }
+}
