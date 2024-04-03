@@ -190,11 +190,61 @@
       font-size: 10px;
     }
     &__subcat-list {
+      margin-bottom: 10px;
       flex-wrap: wrap;
-      gap: 20px;
+      gap: 2px;
     }
+
+    &__commodes &__subcat-list {
+      flex-direction: column;
+    }
+
     &__card-title {
       font-size: 16px;
+    }
+
+    &__commodes &__card-title {
+      line-height: 16px;
+    }
+
+    &__sofas {
+      padding: 30px;
+    }
+    &__sofas &__card-title {
+      font-size: 24px;
+    }
+    &__sofas &__subcat-list {
+      margin-bottom: 14px;
+      gap: 20px;
+    }
+    &__sofas &__subcat-item {
+      font-size: 14px;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .top-category {
+    &__sofas {
+      background-image: url('../img/tc-sofas-320.png');
+      background-position: bottom 16px center;
+    }
+    &__armchairs {
+      background-image: url('../img/tc-armchairs-320.png');
+      background-position: bottom 16px center;
+    }
+    &__beds {
+      background-image: url('../img/tc-beds-320.png');
+      background-position: bottom 16px center;
+      background-size: 100% auto;
+    }
+    &__commodes {
+      background-image: url('../img/tc-commodes-320.png');
+      background-position: bottom 16px center;
+    }
+    &__chairs {
+      background-image: url('../img/tc-chairs-320.png');
+      background-position: bottom 16px center;
     }
   }
 }
