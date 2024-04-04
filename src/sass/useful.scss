@@ -1,10 +1,124 @@
 .useful {
+  margin-bottom: 70px;
   &__title {
+    margin-bottom: 26px;
     color: var(--black, #333);
     font-family: 'Open Sans Reg';
     font-size: 32px;
     font-style: normal;
     font-weight: 400;
     line-height: 100%; /* 32px */
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr;
+    grid-column-gap: 32px;
+    grid-row-gap: 0px;
+  }
+
+  &__card {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    padding: 30px;
+    min-height: 676px;
+    border-radius: 10px;
+    background-color: #f6f6f6;
+    background-repeat: no-repeat;
+  }
+
+  &__top-card {
+    height: 426px;
+  }
+
+  &__descr {
+    margin-bottom: auto;
+    color: var(--black, #333);
+    font-family: 'Open Sans Reg';
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  &__card-1 {
+    background-image: url('../img/uf-1-1920.png');
+  }
+  &__card-2 {
+    background-image: url('../img/uf-2-1920.png');
+  }
+  &__card-3,
+  &__card-4,
+  &__card-5 {
+    display: none;
+  }
+}
+
+@media (max-width: 1024px) {
+  .useful {
+    &__list {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    &__card {
+      min-height: 456px;
+    }
+    &__top-card {
+      height: 202px;
+    }
+    &__descr {
+      font-size: 16px;
+    }
+    &__card-1 {
+      background-image: url('../img/uf-1-1024.png');
+    }
+    &__card-2 {
+      background-image: url('../img/uf-2-1024.png');
+    }
+    &__card-3 {
+      display: flex;
+      background-image: url('../img/uf-3-1024.png');
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .useful {
+    &__list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+    &__card {
+      background-size: 100% 202px;
+    }
+    &__card-3 {
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .useful {
+    &__title {
+      font-size: 24px;
+    }
+    &__list {
+      display: flex;
+      flex-direction: column;
+    }
+    &__card:not(:last-child) {
+      margin-bottom: 24px;
+    }
+    &__card-3,
+    &__card-4,
+    &__card-5 {
+      display: flex;
+    }
+    &__card-4 {
+      background-image: url('../img/uf-4-320.png');
+    }
+    &__card-5 {
+      background-image: url('../img/uf-5-320.png');
+    }
   }
 }
