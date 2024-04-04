@@ -79,7 +79,7 @@
   &__subcat-list {
     display: flex;
     margin-bottom: 14px;
-    gap: 30px;
+    // gap: 30px;
   }
 
   &__subcat-item {
@@ -90,13 +90,16 @@
     font-weight: 400;
     line-height: 100%; /* 14px */
   }
-
-  &__img {
-    position: relative;
-    left: -30px;
-    // margin-bottom: 31px;
-    margin: auto 0;
+  &__subcat-item:not(:last-child) {
+    margin-right: 30px;
   }
+
+  // &__img {
+  //   position: relative;
+  //   left: -30px;
+  //   // margin-bottom: 31px;
+  //   margin: auto 0;
+  // }
 
   &__link-box {
     height: 22px;
@@ -169,10 +172,15 @@
     &__chairs {
       background-position: bottom 87px left 0;
     }
+    &__subcat-list {
+      // margin-bottom: 10px;
+      flex-wrap: wrap;
+      // gap: 8px;
+    }
   }
 }
 
-@media (max-width: 700px) {
+@media (max-width: 575px) {
   .top-category {
     padding-top: 162px;
     &__title {
@@ -215,36 +223,69 @@
     }
     &__sofas &__subcat-list {
       margin-bottom: 14px;
-      gap: 20px;
+      // gap: 20px;
+    }
+    &__sofas &__subcat-item:not(:last-child) {
+      margin-right: 18px;
     }
     &__sofas &__subcat-item {
       font-size: 14px;
     }
-  }
-}
-
-@media (max-width: 575px) {
-  .top-category {
     &__sofas {
-      background-image: url('../img/tc-sofas-320.png');
-      background-position: bottom 16px center;
-    }
-    &__armchairs {
-      background-image: url('../img/tc-armchairs-320.png');
-      background-position: bottom 16px center;
+      background-image: url('../img/tc-sofas-1920.png');
+      background-position: bottom 16px left -50px;
+      background-size: auto 212px;
     }
     &__beds {
-      background-image: url('../img/tc-beds-320.png');
-      background-position: bottom 16px center;
-      background-size: 100% auto;
+      background-image: url('../img/tc-beds-1920.png');
+      background-position: bottom 16px left;
+      background-size: auto 104px;
+    }
+    &__armchairs {
+      background-image: url('../img/tc-armchairs-1920.png');
+      background-position: bottom 16px left -16px;
+      background-size: auto 104px;
     }
     &__commodes {
-      background-image: url('../img/tc-commodes-320.png');
-      background-position: bottom 16px center;
+      background-image: url('../img/tc-commodes-1920.png');
+      background-position: bottom 16px left;
+      background-size: auto 90px;
     }
     &__chairs {
       background-image: url('../img/tc-chairs-320.png');
-      background-position: bottom 16px center;
+      background-position: bottom 16px left;
+      background-size: auto 104px;
     }
   }
 }
+
+// @media (max-width: 575px) {
+//   .top-category {
+// &__category-list {
+//   grid-template-rows: 332px 206px 206px;
+//   row-gap: 32px;
+//   column-gap: 16px;
+// }
+// &__sofas {
+//   background-image: url('../img/tc-sofas-320.png');
+//   background-position: bottom 16px center;
+// }
+// &__armchairs {
+//   background-image: url('../img/tc-armchairs-320.png');
+//   background-position: bottom 16px center;
+// }
+// &__beds {
+//   background-image: url('../img/tc-beds-320.png');
+//   background-position: bottom 16px center;
+//   background-size: 100% auto;
+// }
+// &__commodes {
+//   background-image: url('../img/tc-commodes-320.png');
+//   background-position: bottom 16px center;
+// }
+// &__chairs {
+//   background-image: url('../img/tc-chairs-320.png');
+//   background-position: bottom 16px center;
+// }
+//   }
+// }
