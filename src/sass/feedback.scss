@@ -1,4 +1,5 @@
 .feedback {
+  margin-bottom: 70px;
   &__title {
     color: var(--black, #333);
     font-family: 'Open Sans Reg';
@@ -26,7 +27,7 @@
     line-height: normal;
   }
 
-  &__input {
+  &__input-text {
     margin-bottom: 30px;
     padding: 7px 18px;
     width: 100%;
@@ -41,12 +42,89 @@
     // background-color: yellow;
   }
 
+  &__input-text::placeholder {
+    color: #999;
+    font-family: 'Open Sans Reg';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 40px; /* 250% */
+  }
+  // &__input-name,
+  // &__input-phone,
+  // &__input-email {
+  // }
+
   &__btn {
+    margin-bottom: 13px;
     padding: 19px 35px;
+  }
+
+  &__input-checkbox {
+    margin-right: 5px;
+  }
+  &__agreement-label,
+  &__agreement-link {
+    color: #333;
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    -moz-user-select: none;
+    -khtml-user-select: none;
+    -webkit-user-select: none;
+  }
+
+  &__agreement-link {
+    color: var(--primary, #a65cf0);
+    text-decoration-line: underline;
+  }
+  &__agreement-label {
+    position: relative;
+  }
+  // &__input-checkbox:checked + &__agreement-label {
+  //   color: red;
+  // }
+
+  &__input-checkbox:checked + &__agreement-label::before {
+    content: '';
+    position: absolute;
+    left: -22px;
+    top: 1px;
+    display: block;
+    width: 14px;
+    height: 14px;
+    background-image: url('../img/cheked-on.svg');
+    background-repeat: no-repeat;
   }
 
   &__decor {
     background-image: url('../img/fb-decor-1920.png');
     background-position-y: -6px;
+    background-repeat: no-repeat;
+  }
+}
+
+@media (max-width: 1024px) {
+  .feedback {
+    &__grid {
+      display: grid;
+      grid-template-columns: repeat(9, 1fr);
+      grid-template-rows: 1fr;
+      grid-column-gap: 32px;
+      grid-row-gap: 0px;
+    }
+    &__form-box {
+      grid-area: 1 / 1 / 2 / 5;
+    }
+    &__decor {
+      grid-area: 1 / 5 / 2 / 10;
+    }
+
+    &__decor {
+      background-image: url('../img/fb-decor-1024.png');
+      background-position-y: 46px;
+    }
   }
 }

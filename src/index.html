@@ -560,13 +560,29 @@
               обусловливает важность распределения внутренних резервов и ресурсов.
             </p>
             <form action="" class="feedback__form">
-              <input type="text" class="feedback__input" />
-              <input type="text" class="feedback__input" />
-              <input type="text" class="feedback__input" />
+              <input
+                type="text"
+                class="feedback__input-text"
+                placeholder="Как вас зовут?"
+              />
+              <input type="text" class="feedback__input-text" placeholder="Ваш телефон" />
+              <input type="text" class="feedback__input-text" placeholder="Ваш e-mail" />
             </form>
             <button class="btn-contain feedback__btn">Отправить</button>
+            <div class="feedback__agreement-box">
+              <input
+                type="checkbox"
+                name="agree"
+                id="input-agree"
+                class="feedback__input-checkbox"
+              />
+              <label for="input-agree" class="feedback__agreement-label">
+                Принимаю
+              </label>
+              <a href="#" class="feedback__agreement-link">пользовательское соглашение</a>
+            </div>
           </li>
-          <li class="feedback__decor">2</li>
+          <li class="feedback__decor"></li>
         </ul>
       </div>
     </section>
