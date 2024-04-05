@@ -10,6 +10,7 @@
   }
   &__grid {
     display: grid;
+    margin-bottom: 70px;
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: 1fr;
     grid-column-gap: 32px;
