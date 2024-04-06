@@ -1,0 +1,78 @@
+.footer {
+  padding-top: 24px;
+  padding-bottom: 19px;
+  background-color: var(--md_grey, #eaeaea);
+
+  &__container {
+    display: flex;
+    // justify-content: space-between;
+  }
+
+  &__social-box {
+    padding-top: 30px;
+  }
+  &__ok-icon {
+    margin-right: 15px;
+  }
+  &__nav-list {
+    display: flex;
+  }
+  &__nav-link {
+    color: var(--grey, #999);
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 175%; /* 14px */
+  }
+  &__category {
+    color: var(--black, #333);
+    font-size: 16px;
+    line-height: 100%;
+  }
+  &__logo-social-box {
+    // margin-right: auto;
+    // width: 300px;
+    flex-basis: 335px;
+    flex-grow: 0.2;
+  }
+  &__nav {
+    flex-grow: 0.8;
+  }
+  &__nav-item {
+    padding-top: 1px;
+    padding-left: 7px;
+  }
+  &__about-us {
+    // margin-right: 112px;
+    flex-basis: 196px;
+    // width: 300px;
+  }
+  &__services {
+    // margin-right: 132px;
+    flex-basis: 266px;
+    // width: 300px;
+  }
+  &__connection {
+    // margin-right: 145px;
+    flex-basis: 253px;
+    // width: 300px;
+    // max-width: 300px;
+    // flex-grow: 0.3;
+  }
+  &__cooperation {
+    flex-basis: 128px;
+  }
+
+  &__copyright {
+    padding: 5px 0;
+    color: var(--grey, #999);
+    text-align: center;
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    letter-spacing: 0.6px;
+  }
+}
