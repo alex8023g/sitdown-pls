@@ -44,21 +44,13 @@
     padding-left: 7px;
   }
   &__about-us {
-    // margin-right: 112px;
     flex-basis: 196px;
-    // width: 300px;
   }
   &__services {
-    // margin-right: 132px;
     flex-basis: 266px;
-    // width: 300px;
   }
   &__connection {
-    // margin-right: 145px;
     flex-basis: 253px;
-    // width: 300px;
-    // max-width: 300px;
-    // flex-grow: 0.3;
   }
   &__cooperation {
     flex-basis: 128px;
@@ -74,5 +66,98 @@
     font-weight: 400;
     line-height: normal;
     letter-spacing: 0.6px;
+  }
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    &__logo-social-box {
+      flex-grow: 0;
+      flex-basis: 212px;
+    }
+    &__nav {
+      flex-grow: 1;
+    }
+    &__about-us {
+      flex-basis: 159px;
+    }
+    &__services {
+      flex-basis: 229px;
+    }
+    &__connection {
+      flex-basis: 216px;
+    }
+    &__cooperation {
+      flex-basis: 129px;
+    }
+  }
+}
+
+@media (max-width: 900px) {
+  .footer {
+    &__container {
+      flex-direction: column;
+    }
+    &__logo-social-box {
+      display: flex;
+      margin-bottom: 20px;
+      justify-content: space-between;
+      flex-basis: 0;
+    }
+    &__social-box {
+      padding-top: 0;
+    }
+    &__vk-icon {
+      margin-right: 50px;
+    }
+    &__nav-item {
+      padding-left: 0;
+    }
+
+    &__about-us {
+      flex-basis: 122px;
+    }
+    &__services {
+      flex-basis: 194px;
+    }
+    &__connection {
+      flex-basis: 178px;
+    }
+    &__cooperation {
+      flex-basis: 129px;
+    }
+  }
+}
+
+@media (max-width: 575px) {
+  .footer {
+    padding-top: 23px;
+    &__logo-social-box {
+      flex-direction: column;
+      margin-bottom: 22px;
+      align-items: center;
+    }
+
+    &__social-box {
+      padding-top: 23px;
+    }
+    &__vk-icon {
+      margin-right: 0;
+    }
+
+    &__nav-list {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      grid-template-rows: repeat(2, 1fr);
+      grid-column-gap: 18px;
+      grid-row-gap: 20px;
+    }
+
+    &__nav-link {
+      line-height: 170%;
+    }
+    &__category {
+      line-height: 100%;
+    }
   }
 }
