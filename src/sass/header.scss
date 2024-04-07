@@ -166,6 +166,7 @@
   &__extra-menu-link:hover {
     color: #a65cf0;
   }
+
   &__extra-menu-link:focus-visible {
     color: #7033ac;
     background-color: #ebd1ff;
@@ -175,12 +176,12 @@
     color: #7033ac;
   }
 
-  &__search-form:hover {
-    background-color: #eaeaea;
+  &__search-form:hover circle {
+    fill: #eaeaea;
   }
-  &__search-form:focus-within {
-    background-color: #f8efff;
-  }
+  // &__search-form:focus-within {
+  //   background-color: #f8efff;
+  // }
   // &__search-text-input:valid,
   // &__search-form:valid {
   //   background-color: #f6f6f6;
@@ -366,4 +367,19 @@
       height: 33px;
     }
   }
+}
+
+.bgc-red {
+  background-color: red;
+}
+
+.bgc-md-grey {
+  // background-color: #eaeaea;
+  background-color: #eaeaea;
+}
+
+.sf-focus {
+  padding: 12px 28px 12px 30px;
+  border: 2px solid var(--primary, #a65cf0);
+  background-color: #f8efff;
 }

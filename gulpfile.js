@@ -81,6 +81,24 @@ const images = () => {
     .pipe(gulp.dest('./dist/img'));
 };
 
+const scripts = () => {
+  return (
+    gulp
+      .src(['./src/js/components/**.js', './src/js/main.js'])
+      .pipe(gulpif(isDev, sourcemaps.init()))
+      // .pipe(
+      //   babel({
+      //     presets: ['@babel/env'],
+      //   })
+      // )
+      .pipe(concat('main.js'))
+      // .pipe(gulpif(isProd, uglify().on('error', notify.onError())))
+      .pipe(gulpif(isDev, sourcemaps.write('.')))
+      .pipe(gulp.dest('./dist/js'))
+      .pipe(browserSync.stream())
+  );
+};
+
 const watchFiles = () => {
   browserSync.init({
     server: {
@@ -90,6 +108,7 @@ const watchFiles = () => {
 
   // gulp.watch('./src/css/**/*.css', styles);
   gulp.watch('./src/sass/**/*.scss', buildStyles);
+  gulp.watch('./src/js/**/*.js', scripts);
   gulp.watch('./src/*.html', htmlMinify);
   // gulp.watch('./src/js/**/*.js', scripts);
   gulp.watch('./src/resources/**', resources);
@@ -116,5 +135,5 @@ export const htmlMinify = () => {
 // exports.htmlMinify = htmlMinify;
 
 export default isDev
-  ? gulp.series(clean, buildStyles, resources, images, htmlMinify, watchFiles)
-  : gulp.series(clean, buildStyles, resources, images, htmlMinify);
+  ? gulp.series(clean, scripts, buildStyles, resources, images, htmlMinify, watchFiles)
+  : gulp.series(clean, scripts, buildStyles, resources, images, htmlMinify);
