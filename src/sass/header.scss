@@ -1,7 +1,7 @@
 .header {
   padding-bottom: 30px;
   &__phone-extra-menu-row {
-    background-color: #F6F6F6;
+    background-color: #f6f6f6;
   }
 
   &__phone-extra-menu-box {
@@ -16,20 +16,19 @@
   &__phone-box {
     display: flex;
     // margin-right: auto;
-    align-items:center;
+    align-items: center;
     // min-width: 250px;
   }
 
   &__phone-number {
     // color: #FF862F;
-    color: var(--secondary, #FF862F);
-    font-family: "Open Sans Reg";
+    color: var(--secondary, #ff862f);
+    font-family: 'Open Sans Reg';
     font-size: 14px;
     font-style: normal;
     font-weight: 400;
     line-height: 100%;
     /* 14px */
-
   }
 
   &__extra-menu-list {
@@ -38,7 +37,7 @@
     gap: 64px;
     color: var(--grey, #999);
     white-space: nowrap;
-    font-family: "Open Sans Reg";
+    font-family: 'Open Sans Reg';
     font-size: 14px;
     font-style: normal;
     font-weight: 400;
@@ -46,9 +45,12 @@
     /* 14px */
   }
 
-  // &__extra-menu-item:not(:last-child) {
-  //   margin-right: 64px;
-  // }
+  &__extra-menu-link {
+    color: #999;
+    transition-property: color, background-color;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+  }
 
   &__logo-main-menu-box {
     display: flex;
@@ -63,7 +65,6 @@
     align-items: center;
     padding-right: 20px;
     min-width: 230px;
-
   }
   &__main-menu-list {
     display: flex;
@@ -72,16 +73,20 @@
     width: 952px;
     color: var(--black, #333);
     white-space: nowrap;
-    font-family: "Open Sans Reg";
+    font-family: 'Open Sans Reg';
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
     line-height: normal;
     // outline: 1px solid blue;
   }
-  &__main-menu-item {
-
+  &__main-menu-link {
+    color: #333;
+    transition-property: color, background-color;
+    transition-duration: 0.3s;
+    transition-timing-function: ease-in-out;
   }
+
   &__search-box {
     position: relative;
   }
@@ -92,8 +97,9 @@
     padding: 14px 32px 14px 32px;
     max-width: 1061px;
     border-radius: 10px;
-    background-color: #F6F6F6;
+    background-color: #f6f6f6;
   }
+
   &__search-icon {
     margin-right: 7px;
     fill: red;
@@ -103,7 +109,7 @@
     top: 2px;
     width: 100%;
     color: var(--grey, #999);
-    font-family: "Open Sans Reg";
+    font-family: 'Open Sans Reg';
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -112,7 +118,7 @@
 
   &__search-text-input::placeholder {
     color: var(--grey, #999);
-    font-family: "Open Sans Reg";
+    font-family: 'Open Sans Reg';
     font-size: 16px;
     font-style: normal;
     font-weight: 400;
@@ -139,20 +145,80 @@
     height: 33px;
   }
   &__search-icon {
-    fill: #999999
+    fill: #999999;
   }
 
   &__search-text-input:focus + &__search-icon {
-    fill: #A65CF0
+    fill: #a65cf0;
   }
 
+  &__main-menu-link:hover {
+    color: #a65cf0;
+  }
+  &__main-menu-link:focus-visible {
+    background-color: #ebd1ff;
+    outline: none;
+  }
+  &__main-menu-link:active {
+    color: #7033ac;
+  }
 
+  &__extra-menu-link:hover {
+    color: #a65cf0;
+  }
+  &__extra-menu-link:focus-visible {
+    color: #7033ac;
+    background-color: #ebd1ff;
+    outline: none;
+  }
+  &__extra-menu-link:active {
+    color: #7033ac;
+  }
 
+  &__search-form:hover {
+    background-color: #eaeaea;
+  }
+  &__search-form:focus-within {
+    background-color: #f8efff;
+  }
+  // &__search-text-input:valid,
+  // &__search-form:valid {
+  //   background-color: #f6f6f6;
+  // }
+
+  &__search-btn path,
+  &__search-btn circle {
+    transition-property: stroke, fill;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+  }
+
+  &__search-btn:hover path {
+    stroke: #fff;
+  }
+  &__search-btn:hover circle {
+    fill: #a65cf0;
+  }
+
+  &__search-btn:focus-visible path {
+    stroke: #fff;
+  }
+  &__search-btn:focus-visible circle {
+    fill: #c998fb;
+  }
+
+  &__search-btn:active path {
+    stroke: #fff;
+  }
+  &__search-btn:active circle {
+    stroke: #7033ac;
+    fill: #7033ac;
+  }
 }
 
-@media(max-width: 1024px ){
+@media (max-width: 1024px) {
   .header {
-      padding-bottom: 33px;
+    padding-bottom: 33px;
     &__phone-extra-menu-row {
       background-color: white;
     }
@@ -169,7 +235,7 @@
     &__extra-menu-list {
       padding: 18px 36px;
       // gap: 0;
-      background-color: #F6F6F6;
+      background-color: #f6f6f6;
     }
     // &__extra-menu-item:not(:last-child) {
     //   flex-grow: 0.25;
@@ -191,7 +257,7 @@
   }
 }
 
-@media(max-width: 900px) {
+@media (max-width: 900px) {
   .header {
     &__phone-box {
       padding: 0 72px;
@@ -225,19 +291,18 @@
       right: 72px;
       bottom: 145px;
     }
-
   }
 }
 
-@media(max-width: 700px) {
+@media (max-width: 700px) {
   .header {
     &__phone-extra-menu-row {
       position: relative;
       padding-top: 65px;
     }
     &__phone-extra-menu-box {
-      border-top: 1px solid #F6F6F6;
-      border-bottom: 1px solid #F6F6F6;
+      border-top: 1px solid #f6f6f6;
+      border-bottom: 1px solid #f6f6f6;
     }
     &__extra-menu-list {
       display: none;
@@ -250,13 +315,13 @@
       width: 100%;
       height: 50px;
       justify-content: center;
-      background-color: var(--grey_light, #F6F6F6);
+      background-color: var(--grey_light, #f6f6f6);
     }
     &__phone-box {
       padding: 15px 12px 13px 12px;
     }
     &__phone-number {
-      padding:  0;
+      padding: 0;
     }
 
     &__logo-main-menu-box {
@@ -280,7 +345,7 @@
       bottom: 122px;
     }
     &__search-box {
-      padding: 0 10px ;
+      padding: 0 10px;
     }
     &__search-form {
       padding: 14px 30px 14px 32px;
@@ -300,6 +365,5 @@
       width: 33px;
       height: 33px;
     }
-
   }
 }

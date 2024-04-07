@@ -119,6 +119,57 @@
     line-height: 130%; /* 19.2px */
     vertical-align: top;
   }
+
+  &__link-box span {
+    transition-property: color, border-bottom;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+  }
+
+  &__link-box path,
+  &__link-box circle {
+    transition-property: stroke, fill;
+    transition-duration: 0.2s;
+    transition-timing-function: ease-in-out;
+  }
+
+  &__link-box:hover span {
+    border-bottom: 2px solid #a65cf0;
+  }
+
+  &__link-box:focus-visible span {
+    border-bottom: 2px solid #a65cf0;
+  }
+
+  &__link-box:active span {
+    color: #7033ac;
+    border-bottom: 2px solid #7033ac;
+  }
+
+  &__link-box:hover path {
+    stroke: #fff;
+  }
+  &__link-box:hover circle {
+    fill: #a65cf0;
+  }
+
+  &__link-box:focus-visible path {
+    stroke: #fff;
+  }
+  &__link-box:focus-visible circle {
+    fill: #c998fb;
+  }
+  &__link-box:focus-visible {
+    outline: none;
+  }
+
+  &__link-box:active path {
+    stroke: #fff;
+  }
+  &__link-box:active circle {
+    stroke: #7033ac;
+    fill: #7033ac;
+  }
 }
 
 @media (max-width: 1024px) {
