@@ -96,6 +96,12 @@
   background-color: #7033ac;
 }
 
+.breadcrumbs {
+  &__list {
+    display: flex;
+  }
+}
+
 @media (max-width: 1024px) {
   .container {
     padding: 0 36px;
