@@ -131,9 +131,17 @@
     right: 36px;
     bottom: 15px;
   }
-  &__user-img {
+  &__user-link {
+    display: inline-block;
     margin-right: 29px;
     width: 26px;
+  }
+  &__user-img {
+    width: 26px;
+    height: 28px;
+  }
+  &__cart-link {
+    display: inline-block;
     height: 28px;
   }
   &__cart-img {
@@ -214,6 +222,37 @@
   &__search-btn:active circle {
     stroke: #7033ac;
     fill: #7033ac;
+  }
+
+  &__user-img:hover path {
+    fill: #c998fb;
+  }
+  &__cart-img:hover &__cart-path {
+    fill: #c998fb;
+  }
+
+  &__user-link:focus-visible path {
+    fill: #fff;
+  }
+  &__cart-link:focus-visible &__cart-path {
+    fill: #fff;
+  }
+  &__user-link:focus-visible,
+  &__cart-link:focus-visible {
+    background-color: #c998fb;
+    outline: none;
+  }
+  &__user-img:active path {
+    fill: #7033ac;
+    outline: none;
+  }
+  &__cart-img:active &__cart-path {
+    fill: #7033ac;
+    outline: none;
+  }
+  &__user-img:active,
+  &__cart-img:active {
+    outline: none;
   }
 }
 
