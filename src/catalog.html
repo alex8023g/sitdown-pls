@@ -192,91 +192,97 @@
       <aside class="catalog__aside">
         <div class="filter">
           <h3 class="filter__title">Фильтровать по</h3>
-          <h4 class="filter__subtitle">Цвет</h4>
-          <ul class="filter__list">
-            <li class="filter__item">
-              <label for="color-brown" class="filter__label">
-                <input
-                  type="checkbox"
-                  name="brown"
-                  id="color-brown"
-                  class="filter__check-input"
-                />
-                <span class="filter__checkbox"></span>
-                Коричневый
-              </label>
-            </li>
-            <li class="filter__item">
-              <label for="color-black" class="filter__label">
-                <input
-                  type="checkbox"
-                  name="color-black"
-                  id="color-black"
-                  class="filter__check-input"
-                />
-                <span class="filter__checkbox"></span>
-                Черный
-              </label>
-            </li>
-            <li class="filter__item">
-              <label for="color-blue" class="filter__label">
-                <input
-                  type="checkbox"
-                  name="blue"
-                  id="color-blue"
-                  class="filter__check-input"
-                />
-                <span class="filter__checkbox"></span>
-                Синий
-              </label>
-            </li>
-            <li class="filter__item">
-              <label for="color-white" class="filter__label">
-                <input
-                  type="checkbox"
-                  name="white"
-                  id="color-white"
-                  class="filter__check-input"
-                />
-                <span class="filter__checkbox"></span>
-                Белый
-              </label>
-            </li>
-          </ul>
-          <h4 class="filter__subtitle">Категория</h4>
-          <ul class="filter__list">
-            <li class="filter__item">
-              <label for="type-sofas" class="filter__label">
-                <input
-                  type="checkbox"
-                  name="sofas"
-                  id="type-sofas"
-                  class="filter__check-input"
-                />
-                <span class="filter__checkbox"></span>
-                Диваны
-              </label>
-            </li>
-            <li class="filter__item">
-              <label for="type-armchairs" class="filter__label">
-                <input
-                  type="checkbox"
-                  name="armchairs"
-                  id="type-armchairs"
-                  class="filter__check-input"
-                />
-                <span class="filter__checkbox"></span>
-                Кресла
-              </label>
-            </li>
-          </ul>
-          <h4 class="filter__subtitle filter__price-subtitle">Цена</h4>
-          <div class="filter__price-range">
-            <span class="filter__price-text">от</span>
-            <input type="text" class="filter__price-input" placeholder="2000" />
-            <div class="filter__price-to-box">
-              <span class="filter__price-text">до</span>
-              <input type="text" class="filter__price-input" placeholder="150 000" />
+          <div class="filter__color-box">
+            <h4 class="filter__subtitle">Цвет</h4>
+            <ul class="filter__list">
+              <li class="filter__item">
+                <label for="color-brown" class="filter__label">
+                  <input
+                    type="checkbox"
+                    name="brown"
+                    id="color-brown"
+                    class="filter__check-input"
+                  />
+                  <span class="filter__checkbox"></span>
+                  Коричневый
+                </label>
+              </li>
+              <li class="filter__item">
+                <label for="color-black" class="filter__label">
+                  <input
+                    type="checkbox"
+                    name="color-black"
+                    id="color-black"
+                    class="filter__check-input"
+                  />
+                  <span class="filter__checkbox"></span>
+                  Черный
+                </label>
+              </li>
+              <li class="filter__item">
+                <label for="color-blue" class="filter__label">
+                  <input
+                    type="checkbox"
+                    name="blue"
+                    id="color-blue"
+                    class="filter__check-input"
+                  />
+                  <span class="filter__checkbox"></span>
+                  Синий
+                </label>
+              </li>
+              <li class="filter__item">
+                <label for="color-white" class="filter__label">
+                  <input
+                    type="checkbox"
+                    name="white"
+                    id="color-white"
+                    class="filter__check-input"
+                  />
+                  <span class="filter__checkbox"></span>
+                  Белый
+                </label>
+              </li>
+            </ul>
+          </div>
+          <div class="filter__category-box">
+            <h4 class="filter__subtitle">Категория</h4>
+            <ul class="filter__list">
+              <li class="filter__item">
+                <label for="type-sofas" class="filter__label">
+                  <input
+                    type="checkbox"
+                    name="sofas"
+                    id="type-sofas"
+                    class="filter__check-input"
+                  />
+                  <span class="filter__checkbox"></span>
+                  Диваны
+                </label>
+              </li>
+              <li class="filter__item">
+                <label for="type-armchairs" class="filter__label">
+                  <input
+                    type="checkbox"
+                    name="armchairs"
+                    id="type-armchairs"
+                    class="filter__check-input"
+                  />
+                  <span class="filter__checkbox"></span>
+                  Кресла
+                </label>
+              </li>
+            </ul>
+          </div>
+          <div class="filter__price-box">
+            <h4 class="filter__subtitle filter__price-subtitle">Цена</h4>
+            <div class="filter__price-range">
+              <span class="filter__price-text">от</span>
+              <input type="text" class="filter__price-input" placeholder="2000" />
+              <div class="filter__price-to-box">
+                <span class="filter__price-text">до</span>
+                <input type="text" class="filter__price-input" placeholder="150 000" />
+              </div>
             </div>
           </div>
         </div>
@@ -450,6 +456,9 @@
             <li class="pagination__item pagination__item--selected">1</li>
             <li class="pagination__item">
               <a href="#" class="pagination__link">2</a>
+            </li>
+            <li class="pagination__item--opt">
+              <a href="#" class="pagination__link">3</a>
             </li>
           </ul>
         </nav>

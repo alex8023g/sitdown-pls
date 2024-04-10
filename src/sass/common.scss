@@ -128,13 +128,18 @@
     border: 2px solid var(--primary, #a65cf0);
   }
 
-  &__item:not(:last-child) {
-    margin-right: 15px;
-  }
+  // &__item:not(:last-child) {
+  //   margin-right: 15px;
+  // }
 
   &__item--selected {
+    margin-right: 15px;
     color: #fff;
     background-color: var(--primary, #a65cf0);
+  }
+
+  &__item--opt {
+    display: none;
   }
 
   &__link {

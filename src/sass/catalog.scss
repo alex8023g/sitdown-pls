@@ -180,3 +180,23 @@
     display: inline-block;
   }
 }
+
+@media (max-width: 1024px) {
+  .catalog {
+    &__container {
+      display: flex;
+      flex-direction: column;
+    }
+
+    &__oxford {
+      display: none;
+    }
+  }
+
+  .filter {
+    display: flex;
+    &__title {
+      display: none;
+    }
+  }
+}
