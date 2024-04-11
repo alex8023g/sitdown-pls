@@ -184,19 +184,51 @@
 @media (max-width: 1024px) {
   .catalog {
     &__container {
+      position: relative;
       display: flex;
       flex-direction: column;
+    }
+
+    &__title {
+      position: absolute;
+      top: 31px;
+      left: 36px;
+    }
+
+    &__aside {
+      padding-top: 87px;
     }
 
     &__oxford {
       display: none;
     }
+
+    &__main {
+      padding-top: 0;
+    }
   }
 
   .filter {
     display: flex;
+
     &__title {
       display: none;
+    }
+
+    &__list {
+      margin-bottom: 26px;
+    }
+
+    &__color-box {
+      margin-right: 45px;
+    }
+
+    &__category-box {
+      margin-right: 85px;
+    }
+
+    &__price-subtitle {
+      margin-bottom: 5px;
     }
   }
 }
