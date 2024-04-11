@@ -18,7 +18,7 @@
     flex-direction: column;
     padding-top: 30px;
     grid-area: 1 / 1 / 2 / 2;
-    outline: 1px solid green;
+    // outline: 1px solid green;
   }
 
   &__oxford {
@@ -59,7 +59,7 @@
     padding-top: 30px;
     grid-area: 1 / 2 / 2 / 5;
 
-    outline: 1px solid blue;
+    // outline: 1px solid blue;
   }
 
   &__title {
@@ -241,6 +241,8 @@
 
     &__list {
       grid-template-columns: repeat(2, 1fr);
+      // grid-column-gap: 32px;
+      // grid-row-gap: 32px;
     }
 
     &__card-7,
@@ -250,12 +252,67 @@
     }
   }
 
+  .filter {
+    gap: 32px;
+    &__color-box {
+      margin-right: 0;
+      flex-basis: 145px;
+    }
+    &__category-box {
+      margin-right: 0;
+      flex-basis: 147px;
+    }
+  }
+
   .pagination {
     &__item-2 {
       margin-right: 20px;
     }
     &__item--opt {
       display: flex;
+    }
+  }
+}
+
+@media (max-width: 757px) {
+  .breadcrumbs {
+    display: none;
+  }
+
+  .catalog {
+    &__aside {
+      padding-top: 55px;
+    }
+    &__title {
+      top: 0;
+      left: 13px;
+    }
+
+    &__list {
+      grid-column-gap: 16px;
+      grid-row-gap: 16px;
+    }
+  }
+
+  .filter {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: 1fr 88px;
+    grid-column-gap: 25px;
+    grid-row-gap: 0px;
+
+    &__color-box {
+      grid-area: 1 / 1 / 2 / 2;
+    }
+    &__category-box {
+      grid-area: 1 / 2 / 2 / 3;
+    }
+    &__price-box {
+      grid-area: 2 / 1 / 3 / 3;
+    }
+
+    &__list {
+      margin-bottom: 19px;
     }
   }
 }
