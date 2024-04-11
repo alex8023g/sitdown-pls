@@ -232,3 +232,30 @@
     }
   }
 }
+
+@media (max-width: 900px) {
+  .catalog {
+    &__title {
+      left: 70px;
+    }
+
+    &__list {
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    &__card-7,
+    &__card-8,
+    &__card-9 {
+      display: none;
+    }
+  }
+
+  .pagination {
+    &__item-2 {
+      margin-right: 20px;
+    }
+    &__item--opt {
+      display: flex;
+    }
+  }
+}
