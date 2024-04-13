@@ -225,4 +225,65 @@
       }
     }
   }
+
+  @media (max-width: 575px) {
+    .productcard {
+      padding-top: 0px;
+      &__image {
+        min-height: 135px;
+        background-size: contain;
+        background-image: url('../img/d-31-320.png');
+      }
+
+      &__price-box {
+        margin-bottom: 20px;
+      }
+
+      &__star {
+        height: 16px;
+      }
+      &__rating {
+        font-size: 16px;
+      }
+
+      &__title {
+        margin-bottom: 5px;
+        font-size: 16px;
+      }
+
+      &__price {
+        margin-bottom: 15px;
+        padding-top: 10px;
+        font-size: 24px;
+      }
+
+      &__addtocart-link {
+        text-align: center;
+      }
+
+      &__scheme {
+        min-height: 85px;
+      }
+
+      &__parameters {
+        padding-top: 37px;
+      }
+
+      &__param-item {
+        flex-direction: column;
+      }
+      &__param-item:not(:last-child) {
+        margin-bottom: 12px;
+      }
+
+      &__param-name {
+        margin-bottom: 5px;
+        font-size: 10px;
+      }
+
+      &__param-dots {
+        display: none;
+      }
+    }
+  }
 }
