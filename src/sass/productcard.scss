@@ -193,7 +193,35 @@
       flex-direction: column;
 
       &__image {
-        min-height: 200px;
+        min-height: 326px;
+        background-position-y: -5%;
+      }
+
+      &__price-box {
+        margin-bottom: 70px;
+      }
+
+      &__title {
+        margin-bottom: 2px;
+      }
+
+      &__btn {
+        padding: 17px 34px;
+      }
+
+      &__description {
+        margin-bottom: 8px;
+        max-width: 500px;
+      }
+
+      &__scheme {
+        width: 100%;
+        min-height: 135px;
+        background-image: url('../img/scheme-768.png');
+      }
+
+      &__parameters {
+        padding-top: 38px;
       }
     }
   }
