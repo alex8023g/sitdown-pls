@@ -3,7 +3,6 @@
   margin-bottom: 90px;
   padding-top: 48px;
   grid-template-columns: repeat(2, 1fr);
-  // grid-template-rows: repeat(2, 1fr);
   grid-template-rows: 356px 1fr;
   grid-column-gap: 32px;
   grid-row-gap: 0px;
@@ -15,6 +14,7 @@
   &__image {
     background-image: url('../img/d-31-245.png');
     background-repeat: no-repeat;
+    background-size: contain;
   }
 
   &__rating {
@@ -145,5 +145,33 @@
     font-style: normal;
     font-weight: 400;
     line-height: 100%; /* 25.2px */
+  }
+}
+
+@media (max-width: 1024px) {
+  .productcard {
+    padding-top: 36px;
+    grid-template-columns: repeat(9, 1fr);
+    grid-template-rows: 330px 1fr;
+    // grid-column-gap: 32px;
+    // grid-row-gap: 0px;
+
+    &__image {
+      grid-area: 1 / 1 / 2 / 6;
+      background-position-y: 15%;
+    }
+    &__price-box {
+      grid-area: 1 / 6 / 2 / 10;
+    }
+    &__description-box {
+      grid-area: 2 / 1 / 3 / 6;
+    }
+    &__parameters {
+      grid-area: 2 / 6 / 3 / 10;
+    }
+
+    &__param-value {
+      min-width: 215px;
+    }
   }
 }
