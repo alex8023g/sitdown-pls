@@ -1,0 +1,149 @@
+.productcard {
+  display: grid;
+  margin-bottom: 90px;
+  padding-top: 48px;
+  grid-template-columns: repeat(2, 1fr);
+  // grid-template-rows: repeat(2, 1fr);
+  grid-template-rows: 356px 1fr;
+  grid-column-gap: 32px;
+  grid-row-gap: 0px;
+
+  &__header {
+    padding-bottom: 22px;
+  }
+
+  &__image {
+    background-image: url('../img/d-31-245.png');
+    background-repeat: no-repeat;
+  }
+
+  &__rating {
+    padding-left: 0;
+  }
+
+  &__star {
+    margin-right: 2px;
+  }
+
+  &__title {
+    margin-bottom: 1px;
+    color: var(--black, #333);
+    font-family: 'Open Sans Reg';
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%; /* 31.2px */
+  }
+
+  &__notes {
+    color: var(--grey, #999);
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%; /* 14px */
+  }
+
+  &__price {
+    margin-bottom: 20px;
+    padding-top: 20px;
+    color: var(--black, #333);
+    font-family: 'Open Sans Reg';
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%; /* 46.8px */
+  }
+
+  &__btn {
+    padding: 18px 34px;
+  }
+
+  &__addtocart-link {
+    display: block;
+    padding: 12px 30px;
+    color: var(--primary, #a65cf0);
+    font-family: 'Open Sans Reg';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 130%; /* 20.8px */
+  }
+
+  &__subtitle {
+    margin-bottom: 10px;
+    color: var(--black, #333);
+    font-family: 'Open Sans SemiBold';
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 100%; /* 16px */
+  }
+
+  &__description-box {
+    display: flex;
+    flex-direction: column;
+  }
+
+  &__description {
+    margin-bottom: 5px;
+    color: var(--black, #333);
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 180%; /* 25.2px */
+  }
+
+  &__scheme {
+    // height: 100%;
+    max-width: 525px;
+    flex-grow: 1;
+    background-image: url('../img/scheme.png');
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: 0 100%;
+  }
+
+  &__parameters {
+    padding-top: 6px;
+  }
+
+  &__param-item {
+    display: flex;
+  }
+
+  &__param-item:not(:last-child) {
+    margin-bottom: 11px;
+  }
+
+  &__param-item:last-child {
+    margin-bottom: 7px;
+  }
+
+  &__param-name {
+    margin-right: 4px;
+    color: var(--grey, #999);
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%; /* 25.2px */
+  }
+
+  &__param-dots {
+    flex-grow: 1;
+    margin-right: 5px;
+    border-bottom: 2px dotted #999;
+  }
+
+  &__param-value {
+    min-width: 295px;
+    color: var(--black, #333);
+    font-family: 'Open Sans Reg';
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 100%; /* 25.2px */
+  }
+}
