@@ -1,6 +1,6 @@
 .productcard {
   display: grid;
-  margin-bottom: 90px;
+  margin-bottom: 82px;
   padding-top: 48px;
   grid-template-columns: repeat(2, 1fr);
   grid-template-rows: 356px 1fr;
@@ -150,6 +150,7 @@
 
 @media (max-width: 1024px) {
   .productcard {
+    margin-bottom: 69px;
     padding-top: 36px;
     grid-template-columns: repeat(9, 1fr);
     grid-template-rows: 328px 1fr;
@@ -190,6 +191,7 @@
   @media (max-width: 900px) {
     .productcard {
       display: flex;
+      margin-bottom: 30px;
       flex-direction: column;
 
       &__image {
@@ -228,7 +230,9 @@
 
   @media (max-width: 575px) {
     .productcard {
+      margin-bottom: 65px;
       padding-top: 0px;
+
       &__image {
         min-height: 135px;
         background-size: contain;
